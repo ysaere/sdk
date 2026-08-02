@@ -1,0 +1,58 @@
+{
+  "name": "@ysaere/sdk",
+  "version": "0.3.0",
+  "description": "Ysaere TypeScript SDK \u2014 typed /v1 client for builders and machine users. Multi-agent research swarms with a Trust Receipt on every report.",
+  "license": "MIT",
+  "author": "Ysaere, Inc.",
+  "homepage": "https://ysaere.com/builders/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ysaere/sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ysaere/sdk/issues"
+  },
+  "keywords": [
+    "ysaere",
+    "due-diligence",
+    "market-intelligence",
+    "competitive-intelligence",
+    "angel-investing",
+    "provenance",
+    "ai-agents",
+    "mcp"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "type-check": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "typescript": "^5.4.5",
+    "vitest": "3.2.6"
+  }
+}
