@@ -61,14 +61,14 @@ export interface Offering {
 }
 
 export const OFFERINGS: readonly Offering[] = [
-  { alias: 'classify', path: '/v1/intel/classify', credits: 10, label: 'Entity Classify (sync)', swarmType: 'CLASSIFY', mcpTool: null, sync: true },
-  { alias: 'entity-classify', path: '/v1/intel/classify', credits: 10, label: 'Entity Classify (sync)', swarmType: 'CLASSIFY', mcpTool: null, sync: true },
-  { alias: 'classify-entities', path: '/v1/intel/classify', credits: 10, label: 'Entity Classify (sync)', swarmType: 'CLASSIFY', mcpTool: null, sync: true },
+  { alias: 'classify', path: '/v1/intel/classify', credits: 2, label: 'Entity Classify (sync)', swarmType: 'CLASSIFY', mcpTool: null, sync: true },
+  { alias: 'entity-classify', path: '/v1/intel/classify', credits: 2, label: 'Entity Classify (sync)', swarmType: 'CLASSIFY', mcpTool: null, sync: true },
+  { alias: 'classify-entities', path: '/v1/intel/classify', credits: 2, label: 'Entity Classify (sync)', swarmType: 'CLASSIFY', mcpTool: null, sync: true },
   { alias: 'quick-brief', path: '/v1/intel/quick-brief', credits: 20, label: 'Quick Brief (sync)', swarmType: 'QUICK_BRIEF', mcpTool: null, sync: true },
   { alias: 'brief', path: '/v1/intel/quick-brief', credits: 20, label: 'Quick Brief (sync)', swarmType: 'QUICK_BRIEF', mcpTool: null, sync: true },
   { alias: 'nemotron-brief', path: '/v1/intel/quick-brief', credits: 20, label: 'Quick Brief (sync)', swarmType: 'QUICK_BRIEF', mcpTool: null, sync: true },
-  { alias: 'sourced-brief', path: '/v1/intel/sourced-brief', credits: 40, label: 'Sourced Brief (sync)', swarmType: 'SOURCED_BRIEF', mcpTool: null, sync: true },
-  { alias: 'evidence-brief', path: '/v1/intel/sourced-brief', credits: 40, label: 'Sourced Brief (sync)', swarmType: 'SOURCED_BRIEF', mcpTool: null, sync: true },
+  { alias: 'sourced-brief', path: '/v1/intel/sourced-brief', credits: 3, label: 'Sourced Brief (sync)', swarmType: 'SOURCED_BRIEF', mcpTool: null, sync: true },
+  { alias: 'evidence-brief', path: '/v1/intel/sourced-brief', credits: 3, label: 'Sourced Brief (sync)', swarmType: 'SOURCED_BRIEF', mcpTool: null, sync: true },
   { alias: 'vault-search', path: '/v1/intel/vault-search', credits: 5, label: 'Vault Search (sync)', swarmType: 'VAULT_SEARCH', mcpTool: null, sync: true, vaultQuery: true },
   { alias: 'ci', path: '/v1/intel/ci-report', credits: 100, label: 'Company Intelligence', swarmType: 'CI', mcpTool: 'company_intelligence' },
   { alias: 'company', path: '/v1/intel/ci-report', credits: 100, label: 'Company Intelligence', swarmType: 'CI', mcpTool: 'company_intelligence' },

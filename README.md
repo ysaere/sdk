@@ -57,9 +57,9 @@ const client = new YsaereClient({
 
 | Alias | Credits | Report |
 |---|---|---|
-| `classify` / `entity-classify` | 10 | Entity Classify (sync) |
+| `classify` / `entity-classify` | 2 | Entity Classify (sync) |
 | `quick-brief` / `brief` | 20 | Quick Brief (sync) |
-| `sourced-brief` / `evidence-brief` | 40 | Sourced Brief (sync) |
+| `sourced-brief` / `evidence-brief` | 3 | Sourced Brief (sync) |
 | `vault-search` | 5 | Vault Search (sync) |
 | `ci` / `company` / `competitive` | 100 | Company Intelligence |
 | `market` | 150 | Market Intelligence |

@@ -215,7 +215,7 @@ export class YsaereClient {
   }
 
   /**
-   * Sync entity classify (NVIDIA NIM Nano) — 10 credits.
+   * Sync entity classify (NVIDIA NIM Nano) — 2 credits.
    * Returns labels in one response (not a swarm run_id).
    */
   async classify(
@@ -256,7 +256,7 @@ export class YsaereClient {
   }
 
   /**
-   * Sync sourced brief (Exa web ± Vault + NIM Super) — 40 credits.
+   * Sync sourced brief (Exa web ± Vault + NIM Super) — 3 credits.
    */
   async sourcedBrief(
     input:

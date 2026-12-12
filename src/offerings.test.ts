@@ -13,9 +13,9 @@ const MCP_DIRECTORY_INTEL = [
 ] as const;
 
 describe('SDK offerings ↔ classify sync SKU', () => {
-  it('resolves classify aliases to /v1/intel/classify at 10cr', () => {
+  it('resolves classify aliases to /v1/intel/classify at 2cr', () => {
     expect(resolveOffering('classify')?.path).toBe('/v1/intel/classify');
-    expect(resolveOffering('classify')?.credits).toBe(10);
+    expect(resolveOffering('classify')?.credits).toBe(2);
     expect(resolveOffering('classify-entities')?.swarmType).toBe('CLASSIFY');
   });
 
